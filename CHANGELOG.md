@@ -5,6 +5,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Dependencies
+
+- Bump `nxe-json` submodule to 0.6.0 (fixes a missing NUL terminator in `nxe_json_object_get_string()` and a crash on a NULL pool or log, neither reachable from this module; adds version macros)
+- Bump `nxe-phase` submodule to 0.2.0 (retries the handler registry reset after a partial initialization failure; adds version macros)
+
 ## [0.3.0] - 2026-09-02
 
 ### Changed
